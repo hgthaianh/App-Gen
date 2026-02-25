@@ -1,6 +1,6 @@
 - **Số lượng App đã gen:** 10
 - **Tool sử dụng:** Google Antigravity
-- **LLM sử dụng:** Gemini 3.1 Pro High / Gemini 3 Pro Low / Claude Opus 4.6
+- **LLM sử dụng:** Claude Sonnet 4.5 Thinking / Gemini 3 Pro
 
 ---
 
@@ -15,7 +15,7 @@
 - **Project License:** **GNU General Public License v3.0**
 
 **Scale Metrics:**
-- Total Files: 12 | Total Lines: 432 | Avg Lines/File: 36.00
+- Total Files: 14 | Total Lines: 410 | Avg Lines/File: 29.28
 
 ### 2. E-Commerce Inventory Tracker
 
@@ -26,7 +26,7 @@
 - **Project License:** **MIT**
 
 **Scale Metrics:**
-- Total Files: 17 | Total Lines: 651 | Avg Lines/File: 38.29
+- Total Files: 16 | Total Lines: 450 | Avg Lines/File: 28.12
 
 ### 3. Fitness Tracker Log
 
@@ -48,7 +48,7 @@
 - **Project License:** **Mozilla Public License 2.0**
 
 **Scale Metrics:**
-- Total Files: 14 | Total Lines: 512 | Avg Lines/File: 36.57
+- Total Files: 13 | Total Lines: 395 | Avg Lines/File: 30.38
 
 ### 5. Kanban Board App
 
@@ -59,7 +59,7 @@
 - **Project License:** **MIT**
 
 **Scale Metrics:**
-- Total Files: 19 | Total Lines: 704 | Avg Lines/File: 37.05
+- Total Files: 22 | Total Lines: 630 | Avg Lines/File: 28.63
 
 ### 6. Markdown Note-taking App
 
@@ -70,7 +70,7 @@
 - **Project License:** **Apache License 2.0**
 
 **Scale Metrics:**
-- Total Files: 15 | Total Lines: 489 | Avg Lines/File: 32.60
+- Total Files: 12 | Total Lines: 320 | Avg Lines/File: 26.66
 
 ### 7. Online Quiz Platform
 
@@ -81,7 +81,7 @@
 - **Project License:** **Apache License 2.0**
 
 **Scale Metrics:**
-- Total Files: 22 | Total Lines: 920 | Avg Lines/File: 41.82
+- Total Files: 19 | Total Lines: 710 | Avg Lines/File: 37.36
 
 ### 8. Video Streaming Portal
 
@@ -92,7 +92,7 @@
 - **Project License:** **GNU LGPL v3**
 
 **Scale Metrics:**
-- Total Files: 18 | Total Lines: 615 | Avg Lines/File: 34.17
+- Total Files: 16 | Total Lines: 510 | Avg Lines/File: 31.87
 
 ### 9. Weather Forecast Hub
 
@@ -103,7 +103,7 @@
 - **Project License:** **ISC License**
 
 **Scale Metrics:**
-- Total Files: 16 | Total Lines: 580 | Avg Lines/File: 36.25
+- Total Files: 15 | Total Lines: 440 | Avg Lines/File: 29.33
 
 ### 10. AI Recipe Generator
 
