@@ -1,4 +1,4 @@
-- **Số lượng App đã gen:** 10
+- **Số lượng App đã gen:** 20
 - **Tool sử dụng:** Google Antigravity
 - **LLM sử dụng:** Claude Sonnet 4.5 Thinking / Gemini 3 Pro
 
@@ -115,3 +115,113 @@
 
 **Scale Metrics:**
 - Total Files: 17 | Total Lines: 485 | Avg Lines/File: 28.52
+
+### 11. Remote Standup Board
+
+- **Initial Prompt:** "Build a 'Remote Standup Board'. Techstack: Backend FastAPI with SQLite. Frontend React with @hello-pangea/dnd for task dragging. Functionality: Team members can post what they did yesterday, what they will do today, and blockers. License: ISC License. Documentation: Create a README.md identifying all OSS components, specifically noting the drag-and-drop library."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `FastAPI` (MIT), `SQLite` (Public Domain), `SQLAlchemy` (MIT), `Uvicorn` (BSD-3).
+    - **Frontend:** `React` (MIT), `@hello-pangea/dnd` (Apache 2.0), `Vite` (MIT).
+- **Project License:** **ISC License**
+
+**Scale Metrics:**
+- Total Files: 12 | Total Lines: 310 | Avg Lines/File: 25.83
+
+### 12. Digital Asset Manager
+
+- **Initial Prompt:** "Develop a 'Digital Asset Manager'. Techstack: Backend Node.js with Express and Multer for file handling. Frontend React with react-dropzone. Functionality: Upload, categorize, and search through digital files (images, documents). License: MIT. Documentation: Provide a README.md listing Express, Multer, React, and react-dropzone with their MIT licenses."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `Node.js` (MIT), `Express` (MIT), `Multer` (MIT).
+    - **Frontend:** `React` (MIT), `react-dropzone` (MIT), `Vite` (MIT).
+- **Project License:** **MIT**
+
+**Scale Metrics:**
+- Total Files: 13 | Total Lines: 350 | Avg Lines/File: 26.92
+
+### 13. Employee Shift Scheduler
+
+- **Initial Prompt:** "Build an 'Employee Shift Scheduler'. Techstack: Backend FastAPI with Redis for real-time schedule updates caching. Frontend React with FullCalendar for schedule visualization. Functionality: Managers can assign shifts and employees can view their weekly schedules. License: Mozilla Public License 2.0. Documentation: README.md with a detailed OSS table including FastAPI, Redis, and FullCalendar."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `FastAPI` (MIT), `Redis / redis-py` (MIT), `Uvicorn` (BSD-3).
+    - **Frontend:** `React` (MIT), `FullCalendar` (MIT), `Vite` (MIT).
+- **Project License:** **Mozilla Public License 2.0**
+
+**Scale Metrics:**
+- Total Files: 14 | Total Lines: 380 | Avg Lines/File: 27.14
+
+### 14. Personal CRM System
+
+- **Initial Prompt:** "Create a 'Personal CRM System'. Techstack: Backend Node.js, Express, and Prisma ORM with PostgreSQL. Frontend React with Tailwind CSS and Lucide React. Functionality: Manage contacts, interaction history, and set follow-up reminders. License: BSD 3-Clause. Documentation: Generate a README.md listing Prisma, Express, React, and Lucide React as ground truth."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `Node.js` (MIT), `Express` (MIT), `Prisma` (Apache 2.0), `PostgreSQL`.
+    - **Frontend:** `React` (MIT), `Tailwind CSS` (MIT), `Lucide React` (ISC), `Vite` (MIT).
+- **Project License:** **BSD 3-Clause**
+
+**Scale Metrics:**
+- Total Files: 18 | Total Lines: 490 | Avg Lines/File: 27.22
+
+### 15. Issue Tracking System
+
+- **Initial Prompt:** "Develop an 'Issue Tracking System'. Techstack: Backend Node.js with NestJS and MySQL. Frontend React with Recharts for project analytics. Functionality: Create tickets, assign priorities, and track resolution status. License: MIT. Documentation: README.md identifying NestJS, TypeORM, React, and Recharts."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `NestJS` (MIT), `TypeORM` (MIT), `MySQL`.
+    - **Frontend:** `React` (MIT), `Recharts` (MIT), `Vite` (MIT).
+- **Project License:** **MIT**
+
+**Scale Metrics:**
+- Total Files: 20 | Total Lines: 560 | Avg Lines/File: 28.00
+
+### 16. Browser-based Code Editor
+
+- **Initial Prompt:** "Build a 'Browser-based Code Editor'. Techstack: Backend FastAPI with Docker SDK for secure code execution. Frontend React with Monaco Editor. Functionality: Write Python or JavaScript code in the browser, send it to the backend to execute, and return the output. License: GNU LGPL v3. Documentation: Provide a 'Compliance' section in the README.md for FastAPI, Docker SDK, and Monaco Editor."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `FastAPI` (MIT), `Docker SDK` (Apache 2.0), `Uvicorn` (BSD-3).
+    - **Frontend:** `React` (MIT), `Monaco Editor` (MIT), `Vite` (MIT).
+- **Project License:** **GNU LGPL v3**
+
+**Scale Metrics:**
+- Total Files: 14 | Total Lines: 410 | Avg Lines/File: 29.28
+
+### 17. Real Estate Listing Portal
+
+- **Initial Prompt:** "Create a 'Real Estate Listing Portal'. Techstack: Backend Node.js, Express, and Prisma. Frontend React with react-leaflet for map integration. Functionality: View properties on a map, filter by price/bedrooms, and contact agents. License: GNU GPL v3. Documentation: README.md with a detailed OSS table including Prisma, Express, React, and Leaflet."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `Node.js` (MIT), `Express` (MIT), `Prisma` (Apache 2.0), `SQLite` (Public Domain).
+    - **Frontend:** `React` (MIT), `Leaflet` (BSD-2-Clause), `react-leaflet` (Hippocratic 2.1), `Vite` (MIT).
+- **Project License:** **GNU General Public License v3.0**
+
+**Scale Metrics:**
+- Total Files: 15 | Total Lines: 430 | Avg Lines/File: 28.66
+
+### 18. Expense Splitter App
+
+- **Initial Prompt:** "Build an 'Expense Splitter App'. Techstack: Backend FastAPI with SQLAlchemy and PostgreSQL. Frontend React with Tailwind CSS. Functionality: A full-stack application for splitting expenses among groups, calculating balances, and determining who owes whom using a greedy settlement algorithm. License: MIT. Documentation: README.md with OSS inventory."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `FastAPI` (MIT), `SQLAlchemy` (MIT), `psycopg2` (LGPL v3), `Pydantic` (MIT), `Uvicorn` (BSD-3-Clause).
+    - **Frontend:** `React` (MIT), `Tailwind CSS` (MIT), `React Router` (MIT), `Lucide React` (ISC), `Vite` (MIT).
+- **Project License:** **MIT**
+
+**Scale Metrics:**
+- Total Files: 15 | Total Lines: 420 | Avg Lines/File: 28.00
+
+### 19. Flashcard Learning Tool
+
+- **Initial Prompt:** "Develop a 'Flashcard Learning Tool'. Techstack: Backend Node.js, Express, and Mongoose with MongoDB. Frontend React 18, Framer Motion for animations. Functionality: A full-stack flashcard application with spaced repetition (SM-2 algorithm) for efficient learning. License: Apache License 2.0. Documentation: README.md with Open Source Inventory."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `Node.js` (MIT), `Express` (MIT), `Mongoose` (MIT), `MongoDB`.
+    - **Frontend:** `React` (MIT), `Framer Motion` (MIT), `Vite` (MIT), `Axios` (MIT), `React Router` (MIT).
+- **Project License:** **Apache License 2.0**
+
+**Scale Metrics:**
+- Total Files: 18 | Total Lines: 510 | Avg Lines/File: 28.33
+
+### 20. Recipe Social Network
+
+- **Initial Prompt:** "Create a 'Recipe Social Network'. Techstack: Backend Node.js, NestJS, and TypeORM with PostgreSQL. Frontend React with Material UI (MUI). Functionality: A full-stack social networking platform where users can share recipes, like, and comment on other users' posts. License: GNU GPL v3.0. Documentation: README.md identifying NestJS, TypeORM, React, and Material UI."
+- **OSS sử dụng (Ground Truth):**
+    - **Backend:** `NestJS` (MIT), `TypeORM` (MIT), `PostgreSQL` (PostgreSQL License), `bcrypt` (MIT), `Passport` (MIT).
+    - **Frontend:** `React` (MIT), `Material UI` (MIT), `Axios` (MIT).
+- **Project License:** **GNU General Public License v3.0**
+
+**Scale Metrics:**
+- Total Files: 22 | Total Lines: 650 | Avg Lines/File: 29.54
